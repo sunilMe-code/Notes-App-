@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NoteBooks</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="lines">
+            <div class="line1"></div>
+            <div class="line2"></div>
+        </div>
+
+
+        <nav>
+            <div class="lines">
+                <div class="line1"></div>
+                <div class="line2"></div>
+            </div>
+            <div class="logo">
+                <h2>NoteBook</h2>
+            </div>
+            <div class="icons">
+                <i class="ri-twitter-x-fill"></i>
+                <i class="ri-instagram-fill"></i>
+                <i class="ri-linkedin-fill"></i>
+            </div>
+        </nav>
+
+        <div class="search-bar">
+            <div class="search">
+                <input oninput="searchNote(this)" id="search" type="text">
+                <i class="ri-search-eye-line"></i>
+            </div>
+        </div>
+
+        <div class="notes">
+
+            <div class="empty-message" id="emptyMessage">
+                No notes yet. Create your first note!
+            </div>
+
+        </div>
+
+        <div onclick="createNewNote()" id="createNote" class="create-note">
+            <i class="ri-add-large-fill"></i>
+        </div>
+
+        <div id="newNote" class="new-note">
+            <div class="upperpart">
+                <div class="newNote-lines">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                </div>
+                <div class="note-title">
+                    <textarea rows="2" cols="50" id="noteTitle" class='note-title' name="note-title"
+                        placeholder='Title...' maxlength="50"></textarea>
+                </div>
+                <div class="remove">
+                    <i onclick="closeNewNote()" class="ri-close-fill"></i>
+                </div>
+            </div>
+            <div class="middlepart">
+                <textarea rows='18' cols='92' id="noteText" class="note-text"
+                    placeholder='Type to add a note...'></textarea>
+            </div>
+            <div class="bottompart">
+                <button onclick="saveNote()">Save</button>
+                <div class="date">
+                    <span id="day">Monday</span>
+                    <span id="date">23/04/2022</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
